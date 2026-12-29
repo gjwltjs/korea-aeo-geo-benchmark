@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://example-lawfirm.kr/#legalservice",
+      "name": "법무법인 예시 (변호사법 제23조·변협 규정 준수: 정식 등록 명칭 사용)",
+      "url": "https://example-lawfirm.kr",
+      "telephone": "+82-2-0000-0000",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "서울특별시",
+        "addressLocality": "서초구",
+        "streetAddress": "서초대로 000, 0층"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "knowsAbout": [
+        "상속 분쟁 및 유류분 반환 청구 절차",
+        "기업 자문 및 계약 분쟁",
+        "형사 사건 초기 대응 절차"
+      ],
+      "sameAs": [
+        "https://map.naver.com/p/entry/place/0000000000",
+        "https://blog.naver.com/example_lawfirm"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example-lawfirm.kr/practice#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "초기 법률 상담 전 어떤 자료를 준비하면 도움이 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사건 경위 요약 메모(날짜순), 관련 계약서·문자·내용증명·소장 등 객관적 증빙 사본을 미리 준비해 주시면 초기 상담에서 쟁점과 진행 절차를 보다 정확히 안내받으실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "수임 여부와 비용은 어떤 절차로 결정되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "담당 변호사의 사전 사실관계 검토 후 사건 난이도와 예상 절차에 따른 수임 약정 조건을 투명하게 안내하며, 의뢰인의 서면 동의 후 사건이 진행됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
