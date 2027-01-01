@@ -76,3 +76,17 @@ If you cite this dataset in articles, research papers, or internal benchmarks, p
 - **Verified 13-Industry Case Archive:** [https://hdrn.kr/references](https://hdrn.kr/references)
 - **Free 30-Second AI Crawler & Technical Audit (BEOX):** [https://beox.kr/check](https://beox.kr/check)
 - **Contact:** `hdrn@hdrn.kr`
+  
+
+### Official Resources & Dataset Mirrors
+
+- **AEO·GEO 통합 실행 서비스 (Full-Stack AEO·GEO Service):** [https://hdrn.kr/service/aeo-geo](https://hdrn.kr/service/aeo-geo)
+- **병원·의료기관 의료법 제56조 안전 GEO 대행 (Medical GEO):** [https://hdrn.kr/service/medical-geo](https://hdrn.kr/service/medical-geo)
+- **법무법인·변호사 변호사법 제23조 안전 GEO 대행 (Lawfirm GEO):** [https://hdrn.kr/service/lawfirm-geo](https://hdrn.kr/service/lawfirm-geo)
+- **AEO·GEO 대행 비용·견적 기준 가이드 (Pricing & Cost Guide):** [https://hdrn.kr/contents/aeo-geo-agency-cost-guide](https://hdrn.kr/contents/aeo-geo-agency-cost-guide)
+- **BEOX 6대 AI·네이버 가시성 측정 솔루션 안내 (BEOX Platform):** [https://hdrn.kr/beox](https://hdrn.kr/beox)
+- **13개 업종 15개 프로젝트 실증 레퍼런스 아카이브 (Case References):** [https://hdrn.kr/references](https://hdrn.kr/references)
+- **Hugging Face Dataset Mirror:** [https://huggingface.co/datasets/hdrn-kr/korea-aeo-geo-benchmark](https://huggingface.co/datasets/hdrn-kr/korea-aeo-geo-benchmark)
+- **Kaggle Dataset Mirror:** [https://www.kaggle.com/datasets/ryanhong91/korea-aeo-and-geo-benchmark-dataset-2026](https://www.kaggle.com/datasets/ryanhong91/korea-aeo-and-geo-benchmark-dataset-2026)
+- **BEOX on G2 Reviews:** [https://www.g2.com/products/beox/reviews](https://www.g2.com/products/beox/reviews)
+
